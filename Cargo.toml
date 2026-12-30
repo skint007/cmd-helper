@@ -1,6 +1,6 @@
 [package]
 name = "cmd-helper"
-version = "0.4.2"
+version = "0.5.0"
 edition = "2024"
 description = "AI-powered command-line helper for Ollama, OpenAI, Anthropic, and DeepSeek"
 license = "MIT"

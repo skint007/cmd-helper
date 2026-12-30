@@ -253,7 +253,7 @@ dependencies = [
 
 [[package]]
 name = "cmd-helper"
-version = "0.4.2"
+version = "0.5.0"
 dependencies = [
  "arboard",
  "chrono",
